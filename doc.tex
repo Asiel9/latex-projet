@@ -1,0 +1,43 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+% Packages nécessaires
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{url}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+% --- IGNORER LES IMAGES MANQUANTES ---
+\usepackage{graphicx}
+\usepackage{etoolbox}
+\makeatletter
+\def\Ginclude@graphics#1{%
+  \begingroup\fboxsep=0pt\fbox{\textbf{Image manquante:} \texttt{#1}}\endgroup}
+\makeatother
+% -------------------------------------
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+
+\begin{document}
+
+
+\section{Discussions}
+
+From all the results above presented, one can note that NUCs based DVB-T2 system presents the same performance when compared to ATSC 3.0 system for some combination of parameters. Whereas, ATSC 3.0 system is sometimes better than NUCs based DVB-T2 system. These results allow to conclude that the control parity check matrix of the native DVB-T2 can be maintained when NUCs is foreseen to be exploited for some combinations of parameters. However, the exploitation of NUCs based DVB-T2 should require the use of the control parity check matrix of ATSC 3.0 for CR 3/4 especially. Furthermore, one can notice the saturation BER curves in the presence of fading channel. This behaviour is explainable by the error floor region existing on the BER curve of FEC code LDPC. This region shows the BER saturation after the waterfall region~\cite{honfoga}.
+
+\section{Conclusion}
+
+In this paper, DVB-T2 and ATSC 3.0 systems have been compared. The aim was to evaluate the impact of NUCs in DVB-T2 system and NUCs in ATSC 3.0. It has been shown that NUCs based DVB-T2 outperforms the native DVB-T2 by 1.03 dB at a BER of $10^{-4}$. Additionally, NUCs based DVB-T2 and (NUCs and control parity check matrix of ATSC 3.0) based DVB-T2 (called ATSC 3.0) present comparable performance for some codes rates whereas NUCs based DVB-T2 performance is better or degrades when compared to ATSC 3.0. This work studied the parameters which allow NUCs based DVB-T2 to be better than ATSC 3.0. It constitutes a support for standardization of a possible third version of the European standard.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
